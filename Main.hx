@@ -1,6 +1,5 @@
 class Main {
 	static function main() {
-		trace("Hello, world");
-		Sys.println("Hello from " + Sys.systemName());
+		trace("Hello Haxe");
 	}
 }
